@@ -4,8 +4,8 @@ github.com/davecgh/go-spew v1.1.1 h1:vj9j/u1bqnvCEfJOwUhtlOARqs3+rkHYY13jYWTU97c
 github.com/davecgh/go-spew v1.1.1/go.mod h1:J7Y8YcW2NihsgmVo/mv3lAwl/skON4iLHjSsI+c5H38=
 github.com/fatih/color v1.7.0 h1:DkWD4oS2D8LGGgTQ6IvwJJXSL5Vp2ffcQg58nFV38Ys=
 github.com/fatih/color v1.7.0/go.mod h1:Zm6kSWBoL9eyXnKyktHP6abPY2pDugNf5KwzbycvMj4=
-github.com/felixgeelhaar/jirasdk v1.5.2 h1:Q7P/wbF2ptQH8EBI+iqPXyLlYSdQ3L+YYCWW3NLV7XU=
-github.com/felixgeelhaar/jirasdk v1.5.2/go.mod h1:qYjNotQkGQKuwCuz/BJ6y68Xanbqejldd4ur2wlO7i4=
+github.com/felixgeelhaar/jirasdk v1.6.1 h1:Dx6iEQLd274qed2VNJj/MyCK1hK+pv/QWff9QRvMjmY=
+github.com/felixgeelhaar/jirasdk v1.6.1/go.mod h1:7cdrqeit0awjVhq5C0Vry0ustg0IsAl5mYuvpJZKKRU=
 github.com/golang/protobuf v1.5.4 h1:i7eJL8qZTpSEXOPTxNKhASYpMn+8e5Q6AdndVa1dWek=
 github.com/golang/protobuf v1.5.4/go.mod h1:lnTiLA8Wa4RWRcIUkrtSVa5nRhsEGBg48fD6rSs7xps=
 github.com/google/go-cmp v0.6.0 h1:ofyhxvXcZhMsU5ulbFiLKl/XBFqE1GSq7atu8tAmTRI=

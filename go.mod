@@ -3,7 +3,7 @@ module github.com/relicta-tech/plugin-jira
 go 1.24.6
 
 require (
-	github.com/felixgeelhaar/jirasdk v1.5.2
+	github.com/felixgeelhaar/jirasdk v1.6.1
 	github.com/relicta-tech/relicta-plugin-sdk v1.0.0
 )
 
